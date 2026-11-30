@@ -1,0 +1,4 @@
+[TEST LOG] 2026-11-30T22:15:14.705Z - Starting complete booking flow test
+[TEST LOG] 2026-11-30T22:15:16.943Z - Selected room: Single - £100 per night
+[TEST LOG] 2026-11-30T22:15:16.964Z - Booking for: test.user1796076916964@testmail.com
+[TEST LOG] 2026-11-30T22:15:16.993Z - Booking form filled successfully
