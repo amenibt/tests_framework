@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-02T06:43:36.671Z - Testing booking section navigation
+[TEST LOG] 2026-12-02T06:43:37.268Z - Booking section is visible and in viewport

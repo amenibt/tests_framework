@@ -1,2 +1,0 @@
-[TEST LOG] 2026-11-30T22:16:05.024Z - Testing mobile responsiveness
-[TEST LOG] 2026-11-30T22:16:05.551Z - Mobile viewport renders correctly
