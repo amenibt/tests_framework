@@ -1,0 +1,6 @@
+[TEST LOG] 2026-12-03T11:08:17.618Z - Testing room selection to booking flow
+[TEST LOG] 2026-12-03T11:08:18.855Z - Available rooms: 3
+[TEST LOG] 2026-12-03T11:08:18.869Z - Room 1: Single - £100 per night
+[TEST LOG] 2026-12-03T11:08:18.884Z - Room 2: Double - £150 per night
+[TEST LOG] 2026-12-03T11:08:18.896Z - Room 3: Suite - £225 per night
+[TEST LOG] 2026-12-03T11:08:18.953Z - Room selection and booking flow completed

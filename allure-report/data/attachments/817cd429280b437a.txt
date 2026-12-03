@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-03T11:08:50.716Z - Checking hero section visibility
+[TEST LOG] 2026-12-03T11:08:50.736Z - Hero section is visible
