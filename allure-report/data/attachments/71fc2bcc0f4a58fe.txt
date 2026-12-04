@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-03T11:08:53.189Z - Getting detailed room information
-[TEST LOG] 2026-12-03T11:08:53.228Z - Room: Single, Price: £100 per night
