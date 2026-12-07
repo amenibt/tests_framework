@@ -1,1 +1,0 @@
-[TEST LOG] 2026-12-04T17:50:02.719Z - Verifying booking form visibility
