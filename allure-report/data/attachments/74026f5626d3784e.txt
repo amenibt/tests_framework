@@ -1,0 +1,6 @@
+[TEST LOG] 2026-12-08T21:15:31.519Z - Testing shortStay: 2026-12-10 to 2026-12-12
+[TEST LOG] 2026-12-08T21:15:31.551Z - ✓ shortStay dates validated
+[TEST LOG] 2026-12-08T21:15:31.551Z - Testing weekStay: 2026-12-10 to 2026-12-17
+[TEST LOG] 2026-12-08T21:15:31.587Z - ✓ weekStay dates validated
+[TEST LOG] 2026-12-08T21:15:31.587Z - Testing longStay: 2026-12-10 to 2027-01-09
+[TEST LOG] 2026-12-08T21:15:31.625Z - ✓ longStay dates validated

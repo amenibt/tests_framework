@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-07T22:41:07.408Z - Verifying home page loads correctly
-[TEST LOG] 2026-12-07T22:41:07.447Z - Home page loaded successfully
