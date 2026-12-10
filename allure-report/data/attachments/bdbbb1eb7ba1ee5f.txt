@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-08T21:15:55.466Z - Checking room cards visibility
-[TEST LOG] 2026-12-08T21:15:55.507Z - Found 3 room cards on the page

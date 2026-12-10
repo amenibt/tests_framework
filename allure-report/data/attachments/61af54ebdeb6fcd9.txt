@@ -1,1 +1,0 @@
-[TEST LOG] 2026-12-08T21:15:56.848Z - Verifying navigation menu visibility

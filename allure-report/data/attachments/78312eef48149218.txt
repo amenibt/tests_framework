@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-08T21:16:09.018Z - Checking room amenities display
-[TEST LOG] 2026-12-08T21:16:09.054Z - Room amenities:  TV,  WiFi,  Safe
