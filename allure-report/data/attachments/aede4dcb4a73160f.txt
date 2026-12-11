@@ -1,5 +1,0 @@
-[TEST LOG] 2026-12-09T23:59:34.180Z - Testing multiple page reloads
-[TEST LOG] 2026-12-09T23:59:34.987Z - Reload 1/3 successful
-[TEST LOG] 2026-12-09T23:59:35.746Z - Reload 2/3 successful
-[TEST LOG] 2026-12-09T23:59:36.499Z - Reload 3/3 successful
-[TEST LOG] 2026-12-09T23:59:36.499Z - Multiple reloads handled successfully
