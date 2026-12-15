@@ -1,0 +1,4 @@
+[TEST LOG] 2026-12-15T06:25:38.363Z - Testing room grid responsiveness
+[TEST LOG] 2026-12-15T06:25:38.903Z - mobile: 3 rooms visible
+[TEST LOG] 2026-12-15T06:25:39.424Z - tablet: 3 rooms visible
+[TEST LOG] 2026-12-15T06:25:39.946Z - desktop: 3 rooms visible
