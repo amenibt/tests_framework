@@ -1,0 +1,4 @@
+[TEST LOG] 2026-12-16T19:24:22.962Z - Testing navigation visibility across viewports
+[TEST LOG] 2026-12-16T19:24:23.499Z - ✓ Navigation visible on mobile
+[TEST LOG] 2026-12-16T19:24:24.023Z - ✓ Navigation visible on tablet
+[TEST LOG] 2026-12-16T19:24:24.541Z - ✓ Navigation visible on desktop

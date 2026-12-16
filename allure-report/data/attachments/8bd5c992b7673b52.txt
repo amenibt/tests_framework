@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-16T04:14:43.615Z - Verifying location section and map
-[TEST LOG] 2026-12-16T04:14:43.989Z - Location section is visible
