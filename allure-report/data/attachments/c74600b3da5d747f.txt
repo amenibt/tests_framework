@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-16T04:14:35.616Z - Checking multiple rooms are displayed
+[TEST LOG] 2026-12-16T04:14:35.682Z - Found 3 room cards displayed
