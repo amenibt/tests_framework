@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-21T18:48:12.720Z - Testing UI consistency after navigation and reload
+[TEST LOG] 2026-12-21T18:48:14.078Z - Room count consistent: 3 = 3
