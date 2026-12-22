@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-21T18:48:05.337Z - Testing page reload stability
-[TEST LOG] 2026-12-21T18:48:06.097Z - Page reload completed successfully
