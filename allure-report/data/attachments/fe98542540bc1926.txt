@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-23T16:26:20.762Z - Checking booking form input fields
+[TEST LOG] 2026-12-23T16:26:20.805Z - Found 2 input fields in booking form
