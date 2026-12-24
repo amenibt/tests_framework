@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-23T16:27:04.820Z - Testing desktop layout integrity
-[TEST LOG] 2026-12-23T16:27:05.380Z - Desktop layout is intact

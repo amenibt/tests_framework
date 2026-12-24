@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-23T16:26:32.184Z - Testing page navigation
-[TEST LOG] 2026-12-23T16:26:32.751Z - Navigation to Rooms section successful

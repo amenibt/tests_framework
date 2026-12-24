@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-23T16:26:37.381Z - Verifying room titles are visible
-[TEST LOG] 2026-12-23T16:26:37.418Z - Room title: Single
