@@ -1,6 +1,0 @@
-[TEST LOG] 2026-12-24T16:15:48.519Z - Testing booking form on mobile
-[TEST LOG] 2026-12-24T16:15:49.977Z - ✓ Booking form functional on mobile
-[TEST LOG] 2026-12-24T16:15:49.977Z - Testing booking form on tablet
-[TEST LOG] 2026-12-24T16:15:51.244Z - ✓ Booking form functional on tablet
-[TEST LOG] 2026-12-24T16:15:51.244Z - Testing booking form on desktop
-[TEST LOG] 2026-12-24T16:15:52.476Z - ✓ Booking form functional on desktop

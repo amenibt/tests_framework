@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-25T16:24:47.128Z - Testing tablet responsiveness
+[TEST LOG] 2026-12-25T16:24:47.670Z - Tablet viewport shows 3 rooms

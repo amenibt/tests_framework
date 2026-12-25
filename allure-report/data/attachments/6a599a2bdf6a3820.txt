@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-25T16:24:22.480Z - Verifying multiple sections are present
+[TEST LOG] 2026-12-25T16:24:22.517Z - All key sections are visible

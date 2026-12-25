@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-25T16:24:15.548Z - Testing booking form with generated test data
+[TEST LOG] 2026-12-25T16:24:15.548Z - Generated test data: test.user1798215855548@example.com
