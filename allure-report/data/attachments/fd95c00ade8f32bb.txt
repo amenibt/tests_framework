@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-28T19:56:01.077Z - Verifying all major page sections
-[TEST LOG] 2026-12-28T19:56:01.147Z - ✓ All major page sections verified

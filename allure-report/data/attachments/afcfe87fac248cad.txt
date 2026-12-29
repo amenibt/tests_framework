@@ -1,6 +1,0 @@
-[TEST LOG] 2026-12-28T19:55:23.165Z - Measuring page performance
-[TEST LOG] 2026-12-28T19:55:24.003Z - Performance Metrics:
-[TEST LOG] 2026-12-28T19:55:24.003Z - - Load Time: 326ms
-[TEST LOG] 2026-12-28T19:55:24.003Z - - DOM Ready: 295ms
-[TEST LOG] 2026-12-28T19:55:24.003Z - - Response Time: 164ms
-[TEST LOG] 2026-12-28T19:55:24.005Z - Performance metrics within acceptable range
