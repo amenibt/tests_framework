@@ -1,0 +1,2 @@
+[TEST LOG] 2026-12-30T19:30:10.397Z - Verifying room prices are displayed
+[TEST LOG] 2026-12-30T19:30:10.425Z - Room price: £100 per night

@@ -1,4 +1,0 @@
-[TEST LOG] 2026-12-29T17:03:30.773Z - Measuring page performance
-[TEST LOG] 2026-12-29T17:03:31.568Z - Load time: 281ms
-[TEST LOG] 2026-12-29T17:03:31.568Z - DOM ready: 277ms
-[TEST LOG] 2026-12-29T17:03:31.568Z - Response time: 226ms

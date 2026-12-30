@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-29T17:02:45.056Z - Testing room card interactivity
-[TEST LOG] 2026-12-29T17:02:45.109Z - Room cards are clickable and interactive

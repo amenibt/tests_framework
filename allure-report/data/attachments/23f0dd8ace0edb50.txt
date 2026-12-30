@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-29T17:02:37.674Z - Checking footer visibility and content
-[TEST LOG] 2026-12-29T17:02:37.705Z - Footer is visible with content
