@@ -1,7 +1,0 @@
-[TEST LOG] 2026-12-30T19:29:41.570Z - Testing all page sections accessibility
-[TEST LOG] 2026-12-30T19:29:43.801Z - ✓ Navigation section accessible
-[TEST LOG] 2026-12-30T19:29:43.816Z - ✓ Rooms section accessible
-[TEST LOG] 2026-12-30T19:29:44.152Z - ✓ Booking section accessible
-[TEST LOG] 2026-12-30T19:29:44.468Z - ✓ Contact section accessible
-[TEST LOG] 2026-12-30T19:29:44.784Z - ✓ Footer section accessible
-[TEST LOG] 2026-12-30T19:29:44.784Z - All page sections are accessible
