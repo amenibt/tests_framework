@@ -1,0 +1,6 @@
+[TEST LOG] 2027-01-01T17:14:11.765Z - Testing booking for: alice.smith@example.com
+[TEST LOG] 2027-01-01T17:14:11.831Z - ✓ User booking validated: alice.smith@example.com
+[TEST LOG] 2027-01-01T17:14:11.831Z - Testing booking for: bob.johnson@example.com
+[TEST LOG] 2027-01-01T17:14:12.585Z - ✓ User booking validated: bob.johnson@example.com
+[TEST LOG] 2027-01-01T17:14:12.585Z - Testing booking for: carol.williams@example.com
+[TEST LOG] 2027-01-01T17:14:12.650Z - ✓ User booking validated: carol.williams@example.com

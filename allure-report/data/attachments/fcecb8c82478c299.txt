@@ -1,2 +1,0 @@
-[TEST LOG] 2026-12-31T17:04:12.427Z - Testing mobile landscape responsiveness
-[TEST LOG] 2026-12-31T17:04:12.966Z - Mobile landscape viewport renders correctly

@@ -1,0 +1,2 @@
+[TEST LOG] 2027-01-01T17:14:31.813Z - Testing booking form interactivity
+[TEST LOG] 2027-01-01T17:14:31.901Z - Booking form is interactive and accepts input

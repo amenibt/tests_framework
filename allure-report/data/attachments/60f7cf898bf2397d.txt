@@ -1,0 +1,2 @@
+[TEST LOG] 2027-01-01T17:14:38.096Z - Testing room booking buttons
+[TEST LOG] 2027-01-01T17:14:38.133Z - Room booking buttons are clickable
